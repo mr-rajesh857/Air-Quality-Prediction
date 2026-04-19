@@ -3,8 +3,6 @@
 > ML-powered Air Quality Index classification for Indian monitoring stations.  
 > **Stack:** HTML · CSS · Vanilla JS (Frontend) + Flask (Backend) + XGBoost / Random Forest (ML)
 
----
-
 ## 📁 Project Structure
 
 ```
